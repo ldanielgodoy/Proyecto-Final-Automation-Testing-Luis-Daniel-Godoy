@@ -3,12 +3,18 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+
+
 # URLs
 BASE_URL_UI = "https://www.saucedemo.com"
 BASE_URL_API = "https://jsonplaceholder.typicode.com"
 
+
+
 # Configuración del navegador
 BROWSER = os.getenv("BROWSER", "chrome")
+
+
 
 IMPLICIT_WAIT = 30        # espera implícita
 PAGE_LOAD_TIMEOUT = 60    # carga de página
